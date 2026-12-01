@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-29T06:08:39.240Z",
+ "checked": "2026-12-01T14:53:41.056Z",
  "runner": "GitHub Actions",
  "official": [
   {
@@ -28,7 +28,7 @@
   },
   {
    "source": "GST portal due dates",
-   "window": "due 2026-11, 2027-01",
+   "window": "due 2026-12, 2027-01",
    "items": 12,
    "unmatched": [],
    "calendarOnly": []
@@ -36,7 +36,7 @@
  ],
  "links": {
   "total": 686,
-  "answered": 280,
+  "answered": 279,
   "refused": 235,
   "unreachable": [
    {
@@ -389,6 +389,14 @@
      "state-pt-mp-monthly",
      "state-pt-mp-quarterly-return",
      "source state-pt-mp"
+    ]
+   },
+   {
+    "url": "https://nagalandtax.nic.in/",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "source state-pt-nl"
     ]
    },
    {
