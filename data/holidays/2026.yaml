@@ -316,7 +316,7 @@ lists:
     source:
       title: RBI holiday matrix - Mumbai regional office, 2026 (choose the office, All Months, 2026)
       url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
-    verified: 2026-11-01
+    verified: 2026-12-01
     confidence: high
     holidays:
       - date: 2026-01-15
@@ -378,7 +378,7 @@ lists:
     source:
       title: RBI holiday matrix - New Delhi regional office, 2026 (choose the office, All Months, 2026)
       url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
-    verified: 2026-11-01
+    verified: 2026-12-01
     confidence: high
     holidays:
       - date: 2026-01-26
@@ -427,7 +427,7 @@ lists:
     source:
       title: RBI holiday matrix - Bengaluru regional office, 2026 (choose the office, All Months, 2026)
       url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
-    verified: 2026-11-01
+    verified: 2026-12-01
     confidence: high
     holidays:
       - date: 2026-01-15
@@ -488,7 +488,7 @@ lists:
     source:
       title: RBI holiday matrix - Chennai regional office, 2026 (choose the office, All Months, 2026)
       url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
-    verified: 2026-11-01
+    verified: 2026-12-01
     confidence: high
     holidays:
       - date: 2026-01-01
@@ -552,7 +552,7 @@ lists:
     source:
       title: RBI holiday matrix - Kolkata regional office, 2026 (choose the office, All Months, 2026)
       url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
-    verified: 2026-11-01
+    verified: 2026-12-01
     confidence: high
     holidays:
       - date: 2026-01-01
@@ -626,7 +626,7 @@ lists:
     source:
       title: RBI holiday matrix - Hyderabad regional office, 2026 (choose the office, All Months, 2026)
       url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
-    verified: 2026-11-01
+    verified: 2026-12-01
     confidence: high
     holidays:
       - date: 2026-01-15
@@ -679,7 +679,7 @@ lists:
     source:
       title: RBI holiday matrix - Ahmedabad regional office, 2026 (choose the office, All Months, 2026)
       url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
-    verified: 2026-11-01
+    verified: 2026-12-01
     confidence: high
     holidays:
       - date: 2026-01-14
@@ -734,7 +734,7 @@ lists:
     source:
       title: RBI holiday matrix - Kochi regional office, 2026 (choose the office, All Months, 2026)
       url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
-    verified: 2026-11-01
+    verified: 2026-12-01
     confidence: high
     holidays:
       - date: 2026-01-02
@@ -797,7 +797,7 @@ lists:
     source:
       title: RBI holiday matrix - Lucknow regional office, 2026 (choose the office, All Months, 2026)
       url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
-    verified: 2026-11-01
+    verified: 2026-12-01
     confidence: high
     holidays:
       - date: 2026-01-03
@@ -867,7 +867,7 @@ lists:
     source:
       title: RBI holiday matrix - Jaipur regional office, 2026 (choose the office, All Months, 2026)
       url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
-    verified: 2026-11-01
+    verified: 2026-12-01
     confidence: high
     holidays:
       - date: 2026-01-26
@@ -919,7 +919,7 @@ lists:
     source:
       title: RBI holiday matrix - Patna regional office, 2026 (choose the office, All Months, 2026)
       url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
-    verified: 2026-11-01
+    verified: 2026-12-01
     confidence: high
     holidays:
       - date: 2026-01-26
@@ -976,7 +976,7 @@ lists:
     source:
       title: RBI holiday matrix - Bhubaneswar regional office, 2026 (choose the office, All Months, 2026)
       url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
-    verified: 2026-11-01
+    verified: 2026-12-01
     confidence: high
     holidays:
       - date: 2026-01-14
@@ -1029,7 +1029,7 @@ lists:
     source:
       title: RBI holiday matrix - Guwahati regional office, 2026 (choose the office, All Months, 2026)
       url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
-    verified: 2026-11-01
+    verified: 2026-12-01
     confidence: high
     holidays:
       - date: 2026-01-14
@@ -1068,6 +1068,9 @@ lists:
         name: Durga Puja / Vijaya Dashami
       - date: 2026-10-21
         name: Durga Puja / Vijaya Dashami
+      - date: 2026-11-09
+        name: Diwali / Laxmi Puja (Deepawali) / Govardhan Pooja / Vishwakarma Day
+        note: Added from RBI holiday matrix by the monthly holiday update on 2026-12-01.
       - date: 2026-12-25
         name: Christmas
     notes: Holidays under the Negotiable Instruments Act, 1881 for this state as shown in the RBI holiday matrix. RBI omits Sundays; banks are also closed on the second and fourth Saturday of every month (not listed). RBI shows one combined description per date across all states, so the names here are the state-relevant part, checked against the state government holiday list. Bakrid is on 27 May in Assam (28 May in most other states). RBI shows no Good Friday bank holiday for Guwahati.
@@ -1080,7 +1083,7 @@ lists:
     source:
       title: RBI holiday matrix - Bhopal regional office, 2026 (choose the office, All Months, 2026)
       url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
-    verified: 2026-11-01
+    verified: 2026-12-01
     confidence: high
     holidays:
       - date: 2026-01-26
@@ -1136,7 +1139,7 @@ lists:
     source:
       title: RBI holiday matrix - Vijayawada regional office, 2026 (choose the office, All Months, 2026)
       url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
-    verified: 2026-11-01
+    verified: 2026-12-01
     confidence: high
     holidays:
       - date: 2026-01-15
@@ -1177,6 +1180,9 @@ lists:
         name: Mahatma Gandhi Jayanti
       - date: 2026-10-20
         name: Vijaya Dashami
+      - date: 2026-11-05
+        name: Declaration of Local Holiday to Banks in NTR district, in connection with the conduct of the 2nd Ordinary Elections to MPTCs / ZPTCs, 2026
+        note: Added from RBI holiday matrix by the monthly holiday update on 2026-12-01.
       - date: 2026-12-25
         name: Christmas
     notes: Holidays under the Negotiable Instruments Act, 1881 for this state as shown in the RBI holiday matrix. RBI omits Sundays; banks are also closed on the second and fourth Saturday of every month (not listed). RBI shows one combined description per date across all states, so the names here are the state-relevant part, checked against the state government holiday list. The Andhra Pradesh state government list puts some Islamic holidays one day earlier (Id-ul-Fitr 20 Mar, Bakrid 27 May, Muharram 25 Jun, Milad-un-Nabi 25 Aug); the RBI dates are shown here.
@@ -1189,7 +1195,7 @@ lists:
     source:
       title: RBI holiday matrix - Panaji regional office, 2026 (choose the office, All Months, 2026)
       url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
-    verified: 2026-11-01
+    verified: 2026-12-01
     confidence: high
     holidays:
       - date: 2026-01-26
@@ -1236,7 +1242,7 @@ lists:
     source:
       title: RBI holiday matrix - Ranchi regional office, 2026 (choose the office, All Months, 2026)
       url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
-    verified: 2026-11-01
+    verified: 2026-12-01
     confidence: high
     holidays:
       - date: 2026-01-26

@@ -18,7 +18,7 @@ lists:
         url: https://wages-salaires.service.canada.ca/_conf/assets/js/general_holiday.js
       - title: Holidays Act, R.S.C. 1985, c. H-5
         url: https://laws-lois.justice.gc.ca/eng/acts/H-5/FullText.html
-    verified: 2026-11-01
+    verified: 2026-12-01
     confidence: high
     notes: The same ten Canada Labour Code general holidays, dated from the Labour Program's published 2027 list. Christmas Day falls on a Saturday and Boxing Day on a Sunday; where those are non-working days the employee gets the working day immediately before or after (s. 193(2)).
     holidays:
@@ -89,7 +89,7 @@ lists:
     year: 2027
     authority: Payments Canada (operator of Lynx and the ACSS)
     source:
-      title: Payments Canada, system closure schedule (2027 not yet published)
+      title: Payments Canada, system closure schedule
       url: https://www.payments.ca/system-closure-schedule
     alsoSee:
       - title: Archived Payments Canada closure schedule, December 2022 (weekend holidays closed the next business day)
@@ -100,9 +100,9 @@ lists:
         url: https://www.bankofcanada.ca/press/upcoming-events/bank-of-canada-holiday-schedule/
       - title: Bills of Exchange Act, R.S.C. 1985, c. B-4, s. 42 (non-juridical days)
         url: https://laws-lois.justice.gc.ca/eng/acts/B-4/section-42.html
-    verified: 2026-10-15
-    confidence: medium
-    notes: Payments Canada has not published its 2027 schedule; these dates apply its stated rule (closed on the ten federal statutory holidays) and its practice, shown in its 2022 and 2023 schedules, of closing on the next business day for a weekend holiday, and on the Tuesday when Christmas takes the Monday. New Year's Day 2028 is a Saturday, so by the same practice the closure is Monday 3 January 2028, not Friday 31 December 2027.
+    verified: 2026-12-01
+    confidence: high
+    notes: "Payments Canada's published 2027 closures of Lynx and the ACSS: the ten federal statutory holidays, a holiday on a weekend closing the next business day. Easter Monday, Family Day and the Civic Holiday are processing days."
     holidays:
       - date: 2027-01-01
         name: New Year's Day
@@ -144,7 +144,7 @@ lists:
         url: https://www.opm.gov/policy-data-oversight/pay-leave/work-schedules/fact-sheets/Federal-Holidays-In-Lieu-Of-Determination
       - title: OPM federal holidays iCalendar feed
         url: https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/holidays.ics
-    verified: 2026-11-01
+    verified: 2026-12-01
     confidence: high
     notes: Juneteenth and Christmas Day fall on Saturdays (observed Fridays 18 June and 24 December) and Independence Day on a Sunday (observed Monday 5 July). New Year's Day 2028 is a Saturday, so Friday 31 December 2027 is a federal holiday; OPM lists it on its 2028 schedule.
     holidays:

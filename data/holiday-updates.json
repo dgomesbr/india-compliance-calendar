@@ -1,6 +1,89 @@
 {
  "runs": [
   {
+   "date": "2026-12-01",
+   "changes": [
+    {
+     "list": "bank-as-2026",
+     "source": "RBI holiday matrix",
+     "added": [
+      {
+       "date": "2026-11-09",
+       "name": "Diwali / Laxmi Puja (Deepawali) / Govardhan Pooja / Vishwakarma Day"
+      }
+     ],
+     "removed": [],
+     "moved": [],
+     "conflicts": []
+    },
+    {
+     "list": "bank-ap-2026",
+     "source": "RBI holiday matrix",
+     "added": [
+      {
+       "date": "2026-11-05",
+       "name": "Declaration of Local Holiday to Banks in NTR district, in connection with the conduct of the 2nd Ordinary Elections to MPTCs / ZPTCs, 2026"
+      }
+     ],
+     "removed": [],
+     "moved": [],
+     "conflicts": []
+    },
+    {
+     "list": "ca-on-bank-2027",
+     "source": "Payments Canada closure schedule",
+     "added": [],
+     "removed": [],
+     "moved": [],
+     "conflicts": []
+    }
+   ],
+   "confirmed": [
+    "bank-mh-2026",
+    "bank-dl-2026",
+    "bank-ka-2026",
+    "bank-tn-2026",
+    "bank-wb-2026",
+    "bank-tg-2026",
+    "bank-gj-2026",
+    "bank-kl-2026",
+    "bank-up-2026",
+    "bank-rj-2026",
+    "bank-br-2026",
+    "bank-od-2026",
+    "bank-mp-2026",
+    "bank-ga-2026",
+    "bank-jh-2026",
+    "us-federal-2026",
+    "us-federal-2027",
+    "ca-federal-2026",
+    "ca-federal-2027",
+    "ca-on-bank-2026"
+   ],
+   "skipped": [
+    {
+     "source": "National Portal of India holidays 2026",
+     "reason": "HTTP 403"
+    },
+    {
+     "source": "RBI holiday matrix 2027",
+     "reason": "RBI has not published 2027 yet"
+    },
+    {
+     "source": "National Portal of India holidays 2027",
+     "reason": "HTTP 403"
+    },
+    {
+     "source": "NSE trading holidays",
+     "reason": "The operation was aborted due to timeout"
+    },
+    {
+     "source": "NSE settlement holidays",
+     "reason": "The operation was aborted due to timeout"
+    }
+   ]
+  },
+  {
    "date": "2026-11-01",
    "changes": [
     {
