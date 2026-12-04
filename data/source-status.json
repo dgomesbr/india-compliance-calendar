@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01T14:53:41.056Z",
+ "checked": "2026-12-04T00:11:19.253Z",
  "runner": "GitHub Actions",
  "official": [
   {
@@ -36,7 +36,7 @@
  ],
  "links": {
   "total": 686,
-  "answered": 279,
+  "answered": 281,
   "refused": 235,
   "unreachable": [
    {
@@ -389,14 +389,6 @@
      "state-pt-mp-monthly",
      "state-pt-mp-quarterly-return",
      "source state-pt-mp"
-    ]
-   },
-   {
-    "url": "https://nagalandtax.nic.in/",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "source state-pt-nl"
     ]
    },
    {
@@ -1277,20 +1269,11 @@
     ]
    },
    {
-    "url": "https://web.archive.org/web/20231001000335/https://www.payments.ca/system-closure-schedule",
+    "url": "https://web.archive.org/web/20221219221000/https://www.payments.ca/system-closure-schedule",
     "status": "unreachable",
     "detail": "fetch failed",
     "citedBy": [
      "ca-on-bank-2027"
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20250121142111/https://documents.doptcirculars.nic.in/D2/D02est/List%20of%20holidays%202025KtKLw.pdf",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "central-gazetted-2025",
-     "central-restricted-2025"
     ]
    },
    {
