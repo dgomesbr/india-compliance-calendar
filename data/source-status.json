@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T06:50:12.631Z",
+ "checked": "2026-12-09T10:11:15.788Z",
  "runner": "GitHub Actions",
  "official": [
   {
@@ -36,8 +36,8 @@
  ],
  "links": {
   "total": 686,
-  "answered": 277,
-  "refused": 237,
+  "answered": 262,
+  "refused": 244,
   "unreachable": [
    {
     "url": "https://apct.gov.in/apportal/",
@@ -1277,15 +1277,6 @@
     ]
    },
    {
-    "url": "https://wp.vincular.in/wp-content/uploads/2026/09/AR_extension_FY25-26.pdf",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "other-epr-plastic-annual-return",
-     "other-epr-plastic-annual-return (FY2025-26)"
-    ]
-   },
-   {
     "url": "https://www.biharcommercialtax.gov.in/bweb/",
     "status": "unreachable",
     "detail": "fetch failed",
@@ -1392,6 +1383,84 @@
      "sebi-integrated-filing-governance-quarterly",
      "sebi-reconciliation-share-capital-audit-quarterly",
      "sebi-secretarial-compliance-report-annual"
+    ]
+   },
+   {
+    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTAct.aspx",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ts-monthly"
+    ]
+   },
+   {
+    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTAct/07Returns.html",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ap-monthly",
+     "state-pt-ts-monthly"
+    ]
+   },
+   {
+    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTAct/10Payment.html",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ap-enrolment",
+     "state-pt-ts-enrolment"
+    ]
+   },
+   {
+    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTAct/11Consequences.html",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ts-enrolment",
+     "state-pt-ts-monthly"
+    ]
+   },
+   {
+    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTAct/12Penalty.html",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ts-enrolment",
+     "state-pt-ts-monthly"
+    ]
+   },
+   {
+    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTRules.aspx",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ts-enrolment",
+     "state-pt-ts-monthly"
+    ]
+   },
+   {
+    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTSchedule.aspx",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "source state-pt-tg"
+    ]
+   },
+   {
+    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/forms/form5.html",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ap-monthly",
+     "state-pt-ts-monthly"
+    ]
+   },
+   {
+    "url": "https://www.tgct.gov.in/tgportal/faqs/FAQsProfessionTax.doc",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ts-enrolment"
     ]
    },
    {
