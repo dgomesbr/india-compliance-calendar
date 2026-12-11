@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T10:11:15.788Z",
+ "checked": "2026-12-11T14:04:29.219Z",
  "runner": "GitHub Actions",
  "official": [
   {
@@ -36,9 +36,19 @@
  ],
  "links": {
   "total": 686,
-  "answered": 262,
-  "refused": 244,
+  "answered": 248,
+  "refused": 249,
   "unreachable": [
+   {
+    "url": "https://anbca.com/professional-tax-return-filing-pt/",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-mh-ptec",
+     "state-pt-mh-ptrc-annual",
+     "state-pt-mh-ptrc-monthly"
+    ]
+   },
    {
     "url": "https://apct.gov.in/apportal/",
     "status": "unreachable",
@@ -224,6 +234,15 @@
     ]
    },
    {
+    "url": "https://e-startup.in/professional-tax-wb",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-wb-enrolment",
+     "state-pt-wb-monthly"
+    ]
+   },
+   {
     "url": "https://efiling.gstat.gov.in/downloads/manual/GSTAT_Due_date_Notification.pdf",
     "status": "unreachable",
     "detail": "fetch failed",
@@ -273,12 +292,72 @@
     ]
    },
    {
+    "url": "https://gst.karnataka.gov.in/",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ka-enrolment"
+    ]
+   },
+   {
+    "url": "https://gst.karnataka.gov.in/Documents/General/ptnotificationact29323.pdf",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ka-enrolment",
+     "state-pt-ka-monthly"
+    ]
+   },
+   {
+    "url": "https://gst.karnataka.gov.in/latestupdates/ptrod4426.pdf",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ka-enrolment",
+     "state-pt-ka-enrolment (FY2026-27)"
+    ]
+   },
+   {
+    "url": "https://gst.karnataka.gov.in/latestupdates/PTRules01426.pdf",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ka-enrolment"
+    ]
+   },
+   {
+    "url": "https://gst.karnataka.gov.in/Othertaxlaws/PTRULES27012020ason31032019.pdf",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ka-monthly"
+    ]
+   },
+   {
+    "url": "https://gst.karnataka.gov.in/Profession.aspx",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ka-enrolment",
+     "state-pt-ka-monthly",
+     "source state-pt-ka"
+    ]
+   },
+   {
     "url": "https://gstat.gov.in/whats-new/32",
     "status": "unreachable",
     "detail": "fetch failed",
     "citedBy": [
      "gst-gstat-appeal",
      "gst-gstat-backlog-deadline"
+    ]
+   },
+   {
+    "url": "https://hrinformative.com/haryana-labour-welfare-fund-calculator/",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-lwf-hr"
     ]
    },
    {
@@ -469,6 +548,14 @@
     "detail": "fetch failed",
     "citedBy": [
      "source state-pt-wb"
+    ]
+   },
+   {
+    "url": "https://ptax.karnataka.gov.in/",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ka-enrolment"
     ]
    },
    {
@@ -1266,14 +1353,6 @@
     "detail": "fetch failed",
     "citedBy": [
      "gst-gstat-appeal"
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20231001000335/https://www.payments.ca/system-closure-schedule",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "ca-on-bank-2027"
     ]
    },
    {
