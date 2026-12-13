@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T14:04:29.219Z",
+ "checked": "2026-12-13T12:10:37.515Z",
  "runner": "GitHub Actions",
  "official": [
   {
@@ -36,19 +36,9 @@
  ],
  "links": {
   "total": 686,
-  "answered": 248,
-  "refused": 249,
+  "answered": 251,
+  "refused": 246,
   "unreachable": [
-   {
-    "url": "https://anbca.com/professional-tax-return-filing-pt/",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "state-pt-mh-ptec",
-     "state-pt-mh-ptrc-annual",
-     "state-pt-mh-ptrc-monthly"
-    ]
-   },
    {
     "url": "https://apct.gov.in/apportal/",
     "status": "unreachable",
@@ -234,15 +224,6 @@
     ]
    },
    {
-    "url": "https://e-startup.in/professional-tax-wb",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "state-pt-wb-enrolment",
-     "state-pt-wb-monthly"
-    ]
-   },
-   {
     "url": "https://efiling.gstat.gov.in/downloads/manual/GSTAT_Due_date_Notification.pdf",
     "status": "unreachable",
     "detail": "fetch failed",
@@ -350,14 +331,6 @@
     "citedBy": [
      "gst-gstat-appeal",
      "gst-gstat-backlog-deadline"
-    ]
-   },
-   {
-    "url": "https://hrinformative.com/haryana-labour-welfare-fund-calculator/",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "state-lwf-hr"
     ]
    },
    {
@@ -1356,6 +1329,24 @@
     ]
    },
    {
+    "url": "https://web.archive.org/web/20250121142111/https://documents.doptcirculars.nic.in/D2/D02est/List%20of%20holidays%202025KtKLw.pdf",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "central-gazetted-2025",
+     "central-restricted-2025"
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20260308000203/https://www.mahagst.gov.in/mr/profession-tax-and-allied-acts-notifications",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-mh-ptrc-annual",
+     "state-pt-mh-ptrc-monthly"
+    ]
+   },
+   {
     "url": "https://www.biharcommercialtax.gov.in/bweb/",
     "status": "unreachable",
     "detail": "fetch failed",
@@ -1638,6 +1629,16 @@
     "detail": "HTTP 404",
     "citedBy": [
      "state-pt-ka-monthly"
+    ]
+   },
+   {
+    "url": "https://steasy.com/pdf/PROFESSION%20TAX%20FAQs.pdf",
+    "status": "not-found",
+    "detail": "HTTP 404",
+    "citedBy": [
+     "state-pt-mh-ptec",
+     "state-pt-mh-ptrc-annual",
+     "state-pt-mh-ptrc-monthly"
     ]
    },
    {
