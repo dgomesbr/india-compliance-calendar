@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13T12:10:37.515Z",
+ "checked": "2026-12-15T18:50:22.631Z",
  "runner": "GitHub Actions",
  "official": [
   {
@@ -36,8 +36,8 @@
  ],
  "links": {
   "total": 686,
-  "answered": 251,
-  "refused": 246,
+  "answered": 257,
+  "refused": 248,
   "unreachable": [
    {
     "url": "https://apct.gov.in/apportal/",
@@ -441,6 +441,14 @@
      "state-pt-mp-monthly",
      "state-pt-mp-quarterly-return",
      "source state-pt-mp"
+    ]
+   },
+   {
+    "url": "https://ndap.niti.gov.in/",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "source ogd-ndap"
     ]
    },
    {
@@ -1329,6 +1337,14 @@
     ]
    },
    {
+    "url": "https://web.archive.org/web/20221219221000/https://www.payments.ca/system-closure-schedule",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "ca-on-bank-2027"
+    ]
+   },
+   {
     "url": "https://web.archive.org/web/20250121142111/https://documents.doptcirculars.nic.in/D2/D02est/List%20of%20holidays%202025KtKLw.pdf",
     "status": "unreachable",
     "detail": "fetch failed",
@@ -1456,84 +1472,6 @@
     ]
    },
    {
-    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTAct.aspx",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "state-pt-ts-monthly"
-    ]
-   },
-   {
-    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTAct/07Returns.html",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "state-pt-ap-monthly",
-     "state-pt-ts-monthly"
-    ]
-   },
-   {
-    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTAct/10Payment.html",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "state-pt-ap-enrolment",
-     "state-pt-ts-enrolment"
-    ]
-   },
-   {
-    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTAct/11Consequences.html",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "state-pt-ts-enrolment",
-     "state-pt-ts-monthly"
-    ]
-   },
-   {
-    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTAct/12Penalty.html",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "state-pt-ts-enrolment",
-     "state-pt-ts-monthly"
-    ]
-   },
-   {
-    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTRules.aspx",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "state-pt-ts-enrolment",
-     "state-pt-ts-monthly"
-    ]
-   },
-   {
-    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTSchedule.aspx",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "source state-pt-tg"
-    ]
-   },
-   {
-    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/forms/form5.html",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "state-pt-ap-monthly",
-     "state-pt-ts-monthly"
-    ]
-   },
-   {
-    "url": "https://www.tgct.gov.in/tgportal/faqs/FAQsProfessionTax.doc",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "state-pt-ts-enrolment"
-    ]
-   },
-   {
     "url": "https://www.wcd.gov.in/documents/legislations",
     "status": "unreachable",
     "detail": "fetch failed",
@@ -1629,16 +1567,6 @@
     "detail": "HTTP 404",
     "citedBy": [
      "state-pt-ka-monthly"
-    ]
-   },
-   {
-    "url": "https://steasy.com/pdf/PROFESSION%20TAX%20FAQs.pdf",
-    "status": "not-found",
-    "detail": "HTTP 404",
-    "citedBy": [
-     "state-pt-mh-ptec",
-     "state-pt-mh-ptrc-annual",
-     "state-pt-mh-ptrc-monthly"
     ]
    },
    {
