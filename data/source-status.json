@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T18:50:22.631Z",
+ "checked": "2026-12-17T05:02:49.564Z",
  "runner": "GitHub Actions",
  "official": [
   {
@@ -36,8 +36,8 @@
  ],
  "links": {
   "total": 686,
-  "answered": 257,
-  "refused": 248,
+  "answered": 253,
+  "refused": 244,
   "unreachable": [
    {
     "url": "https://apct.gov.in/apportal/",
@@ -246,6 +246,14 @@
     "detail": "fetch failed",
     "citedBy": [
      "source gst-einvoice-portal"
+    ]
+   },
+   {
+    "url": "https://esankhyiki.mospi.gov.in/",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "source ogd-esankhyiki-api"
     ]
    },
    {
@@ -1337,29 +1345,11 @@
     ]
    },
    {
-    "url": "https://web.archive.org/web/20221219221000/https://www.payments.ca/system-closure-schedule",
+    "url": "https://web.archive.org/web/20231001000335/https://www.payments.ca/system-closure-schedule",
     "status": "unreachable",
     "detail": "fetch failed",
     "citedBy": [
      "ca-on-bank-2027"
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20250121142111/https://documents.doptcirculars.nic.in/D2/D02est/List%20of%20holidays%202025KtKLw.pdf",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "central-gazetted-2025",
-     "central-restricted-2025"
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20260308000203/https://www.mahagst.gov.in/mr/profession-tax-and-allied-acts-notifications",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "state-pt-mh-ptrc-annual",
-     "state-pt-mh-ptrc-monthly"
     ]
    },
    {
@@ -1469,6 +1459,84 @@
      "sebi-integrated-filing-governance-quarterly",
      "sebi-reconciliation-share-capital-audit-quarterly",
      "sebi-secretarial-compliance-report-annual"
+    ]
+   },
+   {
+    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTAct.aspx",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ts-monthly"
+    ]
+   },
+   {
+    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTAct/07Returns.html",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ap-monthly",
+     "state-pt-ts-monthly"
+    ]
+   },
+   {
+    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTAct/10Payment.html",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ap-enrolment",
+     "state-pt-ts-enrolment"
+    ]
+   },
+   {
+    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTAct/11Consequences.html",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ts-enrolment",
+     "state-pt-ts-monthly"
+    ]
+   },
+   {
+    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTAct/12Penalty.html",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ts-enrolment",
+     "state-pt-ts-monthly"
+    ]
+   },
+   {
+    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTRules.aspx",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ts-enrolment",
+     "state-pt-ts-monthly"
+    ]
+   },
+   {
+    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTSchedule.aspx",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "source state-pt-tg"
+    ]
+   },
+   {
+    "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/forms/form5.html",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ap-monthly",
+     "state-pt-ts-monthly"
+    ]
+   },
+   {
+    "url": "https://www.tgct.gov.in/tgportal/faqs/FAQsProfessionTax.doc",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-ts-enrolment"
     ]
    },
    {

@@ -1,9 +1,9 @@
 {
  "source": "Bank of Canada daily exchange rates",
  "url": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/",
- "date": "2026-12-14",
- "cadPerInr": 0.01565,
- "usdcad": 1.4428,
- "usdPerInr": 0.010847,
- "fetched": "2026-12-15T18:44:22.740Z"
+ "date": "2026-12-16",
+ "cadPerInr": 0.01571,
+ "usdcad": 1.447,
+ "usdPerInr": 0.0108569,
+ "fetched": "2026-12-17T04:57:02.971Z"
 }
