@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T04:21:03.534Z",
+ "checked": "2026-12-21T04:32:53.989Z",
  "runner": "GitHub Actions",
  "official": [
   {
@@ -20,8 +20,8 @@
  ],
  "links": {
   "total": 686,
-  "answered": 252,
-  "refused": 245,
+  "answered": 254,
+  "refused": 243,
   "unreachable": [
    {
     "url": "https://apct.gov.in/apportal/",
@@ -40,11 +40,12 @@
     ]
    },
    {
-    "url": "https://comtax.assam.gov.in/information-and-services/assam-professional-tax",
+    "url": "https://chennaicorporation.gov.in/gcc/pdf/PT_Press_Release.pdf",
     "status": "unreachable",
     "detail": "fetch failed",
     "citedBy": [
-     "source state-pt-as"
+     "state-pt-tn-employer-halfyearly",
+     "source state-pt-tn"
     ]
    },
    {
@@ -408,6 +409,14 @@
     ]
    },
    {
+    "url": "https://meggst.gov.in/",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "source state-pt-ml"
+    ]
+   },
+   {
     "url": "https://mptax.mp.gov.in/mpvatweb/download/act/pdf/PTACTRules.pdf",
     "status": "unreachable",
     "detail": "fetch failed",
@@ -425,6 +434,14 @@
      "state-pt-mp-monthly",
      "state-pt-mp-quarterly-return",
      "source state-pt-mp"
+    ]
+   },
+   {
+    "url": "https://nagalandtax.nic.in/",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "source state-pt-nl"
     ]
    },
    {
@@ -1310,23 +1327,6 @@
     "detail": "fetch failed",
     "citedBy": [
      "gst-gstat-appeal"
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20231001000335/https://www.payments.ca/system-closure-schedule",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "ca-on-bank-2027"
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20250121142111/https://documents.doptcirculars.nic.in/D2/D02est/List%20of%20holidays%202025KtKLw.pdf",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "central-gazetted-2025",
-     "central-restricted-2025"
     ]
    },
    {
