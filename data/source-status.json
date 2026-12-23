@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T04:32:53.989Z",
+ "checked": "2026-12-23T05:12:10.684Z",
  "runner": "GitHub Actions",
  "official": [
   {
@@ -20,8 +20,8 @@
  ],
  "links": {
   "total": 686,
-  "answered": 254,
-  "refused": 243,
+  "answered": 251,
+  "refused": 246,
   "unreachable": [
    {
     "url": "https://apct.gov.in/apportal/",
@@ -37,15 +37,6 @@
     "detail": "fetch failed",
     "citedBy": [
      "source state-lwf-ap"
-    ]
-   },
-   {
-    "url": "https://chennaicorporation.gov.in/gcc/pdf/PT_Press_Release.pdf",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "state-pt-tn-employer-halfyearly",
-     "source state-pt-tn"
     ]
    },
    {
@@ -258,6 +249,14 @@
     ]
    },
    {
+    "url": "https://go.lsgkerala.gov.in/files/go20240627_37169.pdf",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-kl-halfyearly"
+    ]
+   },
+   {
     "url": "https://gst.karnataka.gov.in/",
     "status": "unreachable",
     "detail": "fetch failed",
@@ -406,14 +405,6 @@
     "detail": "fetch failed",
     "citedBy": [
      "source state-lwf-tn"
-    ]
-   },
-   {
-    "url": "https://meggst.gov.in/",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "source state-pt-ml"
     ]
    },
    {
@@ -1327,6 +1318,15 @@
     "detail": "fetch failed",
     "citedBy": [
      "gst-gstat-appeal"
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20250121142111/https://documents.doptcirculars.nic.in/D2/D02est/List%20of%20holidays%202025KtKLw.pdf",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "central-gazetted-2025",
+     "central-restricted-2025"
     ]
    },
    {
