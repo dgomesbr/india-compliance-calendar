@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T05:12:10.684Z",
+ "checked": "2026-12-25T05:02:59.843Z",
  "runner": "GitHub Actions",
  "official": [
   {
@@ -20,8 +20,8 @@
  ],
  "links": {
   "total": 686,
-  "answered": 251,
-  "refused": 246,
+  "answered": 248,
+  "refused": 248,
   "unreachable": [
    {
     "url": "https://apct.gov.in/apportal/",
@@ -37,6 +37,14 @@
     "detail": "fetch failed",
     "citedBy": [
      "source state-lwf-ap"
+    ]
+   },
+   {
+    "url": "https://comtax.assam.gov.in/information-and-services/assam-professional-tax",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "source state-pt-as"
     ]
    },
    {
@@ -225,6 +233,14 @@
     ]
    },
    {
+    "url": "https://eportal.incometax.gov.in/iec/foservices/#/pre-login/verifyYourPAN",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "source entity-pan-verification"
+    ]
+   },
+   {
     "url": "https://ewaybillgst.gov.in/",
     "status": "unreachable",
     "detail": "fetch failed",
@@ -246,14 +262,6 @@
     "detail": "fetch failed",
     "citedBy": [
      "source state-lwf-gj"
-    ]
-   },
-   {
-    "url": "https://go.lsgkerala.gov.in/files/go20240627_37169.pdf",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "state-pt-kl-halfyearly"
     ]
    },
    {
@@ -537,6 +545,16 @@
     "detail": "fetch failed",
     "citedBy": [
      "source state-pt-sk"
+    ]
+   },
+   {
+    "url": "https://steasy.com/pdf/PROFESSION%20TAX%20FAQs.pdf",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-mh-ptec",
+     "state-pt-mh-ptrc-annual",
+     "state-pt-mh-ptrc-monthly"
     ]
    },
    {
@@ -1318,15 +1336,6 @@
     "detail": "fetch failed",
     "citedBy": [
      "gst-gstat-appeal"
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20250121142111/https://documents.doptcirculars.nic.in/D2/D02est/List%20of%20holidays%202025KtKLw.pdf",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "central-gazetted-2025",
-     "central-restricted-2025"
     ]
    },
    {
