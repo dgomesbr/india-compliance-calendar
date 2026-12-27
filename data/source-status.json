@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T05:02:59.843Z",
+ "checked": "2026-12-27T04:50:33.887Z",
  "runner": "GitHub Actions",
  "official": [
   {
@@ -20,8 +20,8 @@
  ],
  "links": {
   "total": 686,
-  "answered": 248,
-  "refused": 248,
+  "answered": 251,
+  "refused": 245,
   "unreachable": [
    {
     "url": "https://apct.gov.in/apportal/",
@@ -230,14 +230,6 @@
     "detail": "fetch failed",
     "citedBy": [
      "source gst-einvoice-portal"
-    ]
-   },
-   {
-    "url": "https://eportal.incometax.gov.in/iec/foservices/#/pre-login/verifyYourPAN",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "source entity-pan-verification"
     ]
    },
    {
@@ -1339,12 +1331,20 @@
     ]
    },
    {
-    "url": "https://web.archive.org/web/20260308000203/https://www.mahagst.gov.in/mr/profession-tax-and-allied-acts-notifications",
+    "url": "https://web.archive.org/web/20221219221000/https://www.payments.ca/system-closure-schedule",
     "status": "unreachable",
     "detail": "fetch failed",
     "citedBy": [
-     "state-pt-mh-ptrc-annual",
-     "state-pt-mh-ptrc-monthly"
+     "ca-on-bank-2027"
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20250121142111/https://documents.doptcirculars.nic.in/D2/D02est/List%20of%20holidays%202025KtKLw.pdf",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "central-gazetted-2025",
+     "central-restricted-2025"
     ]
    },
    {
