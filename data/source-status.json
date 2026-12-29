@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T04:50:33.887Z",
+ "checked": "2026-12-29T06:20:25.357Z",
  "runner": "GitHub Actions",
  "official": [
   {
@@ -20,7 +20,7 @@
  ],
  "links": {
   "total": 686,
-  "answered": 251,
+  "answered": 253,
   "refused": 245,
   "unreachable": [
    {
@@ -524,6 +524,14 @@
     ]
    },
    {
+    "url": "https://rera.goa.gov.in/Commonimage?IMG_PATH=5/0WkPfo5LroVL2qNvJBHg==",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "other-rera-annual-audit-form5"
+    ]
+   },
+   {
     "url": "https://shramsuvidha.gov.in/",
     "status": "unreachable",
     "detail": "fetch failed",
@@ -537,16 +545,6 @@
     "detail": "fetch failed",
     "citedBy": [
      "source state-pt-sk"
-    ]
-   },
-   {
-    "url": "https://steasy.com/pdf/PROFESSION%20TAX%20FAQs.pdf",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "state-pt-mh-ptec",
-     "state-pt-mh-ptrc-annual",
-     "state-pt-mh-ptrc-monthly"
     ]
    },
    {
@@ -1328,23 +1326,6 @@
     "detail": "fetch failed",
     "citedBy": [
      "gst-gstat-appeal"
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20221219221000/https://www.payments.ca/system-closure-schedule",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "ca-on-bank-2027"
-    ]
-   },
-   {
-    "url": "https://web.archive.org/web/20250121142111/https://documents.doptcirculars.nic.in/D2/D02est/List%20of%20holidays%202025KtKLw.pdf",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "central-gazetted-2025",
-     "central-restricted-2025"
     ]
    },
    {
