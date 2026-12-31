@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T06:20:25.357Z",
+ "checked": "2026-12-31T05:29:35.981Z",
  "runner": "GitHub Actions",
  "official": [
   {
@@ -20,8 +20,8 @@
  ],
  "links": {
   "total": 686,
-  "answered": 253,
-  "refused": 245,
+  "answered": 252,
+  "refused": 244,
   "unreachable": [
    {
     "url": "https://apct.gov.in/apportal/",
@@ -230,6 +230,14 @@
     "detail": "fetch failed",
     "citedBy": [
      "source gst-einvoice-portal"
+    ]
+   },
+   {
+    "url": "https://eportal.incometax.gov.in/iec/foservices/#/pre-login/verifyYourPAN",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "source entity-pan-verification"
     ]
    },
    {
@@ -1326,6 +1334,15 @@
     "detail": "fetch failed",
     "citedBy": [
      "gst-gstat-appeal"
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20260308000203/https://www.mahagst.gov.in/mr/profession-tax-and-allied-acts-notifications",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-mh-ptrc-annual",
+     "state-pt-mh-ptrc-monthly"
     ]
    },
    {
