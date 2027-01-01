@@ -1,0 +1,220 @@
+# Holiday calendars abroad for 2028: Canada, Ontario and the United States.
+lists:
+  - id: ca-federal-2028
+    title: Canada federal statutory holidays 2028 (Canada Labour Code general holidays)
+    kind: statutory
+    scope: CA
+    year: 2028
+    authority: Employment and Social Development Canada, Labour Program (Canada Labour Code, R.S.C. 1985, c. L-2, s. 166)
+    source:
+      title: Labour Program general holiday pay calculator (lists each general holiday with its date)
+      url: https://wages-salaires.service.canada.ca/en/gen_holiday/index.html
+    alsoSee:
+      - title: Canada Labour Code s. 166, definition of general holiday
+        url: https://laws-lois.justice.gc.ca/eng/acts/L-2/section-166.html
+      - title: Canada Labour Code s. 193, general holiday falling on a non-working day
+        url: https://laws-lois.justice.gc.ca/eng/acts/L-2/section-193.html
+      - title: Labour Program calculator data file with the dated list
+        url: https://wages-salaires.service.canada.ca/_conf/assets/js/general_holiday.js
+      - title: Holidays Act, R.S.C. 1985, c. H-5
+        url: https://laws-lois.justice.gc.ca/eng/acts/H-5/FullText.html
+    verified: 2027-01-01
+    confidence: medium
+    notes: Drafted from the statutory rule by the source refresher on 2027-01-01; replace with the authority's published list when it appears.
+    holidays:
+      - date: 2028-01-01
+        name: New Year's Day
+        note: "A Saturday: where it is a non-working day, a substitute day off applies."
+      - date: 2028-04-14
+        name: Good Friday
+      - date: 2028-05-22
+        name: Victoria Day
+      - date: 2028-07-01
+        name: Canada Day
+        note: "A Saturday: where it is a non-working day, a substitute day off applies."
+      - date: 2028-09-04
+        name: Labour Day
+      - date: 2028-09-30
+        name: National Day for Truth and Reconciliation
+        note: "A Saturday: where it is a non-working day, a substitute day off applies."
+      - date: 2028-10-09
+        name: Thanksgiving Day
+      - date: 2028-11-11
+        name: Remembrance Day
+        note: "A Saturday: where it is a non-working day, a substitute day off applies."
+      - date: 2028-12-25
+        name: Christmas Day
+      - date: 2028-12-26
+        name: Boxing Day
+  - id: ca-on-statutory-2028
+    title: Ontario public holidays 2028 (Employment Standards Act, 2000)
+    kind: statutory
+    scope: CA-ON
+    year: 2028
+    authority: Government of Ontario, Ministry of Labour, Immigration, Training and Skills Development (Employment Standards Act, 2000, S.O. 2000, c. 41)
+    source:
+      title: "Your guide to the Employment Standards Act: public holidays (ontario.ca)"
+      url: https://www.ontario.ca/document/your-guide-employment-standards-act-0/public-holidays
+    alsoSee:
+      - title: Employment Standards Act, 2000, s. 1(1) public holiday and s. 29 public holiday not ordinarily a working day (e-Laws)
+        url: https://www.ontario.ca/laws/statute/00e41
+      - title: Labour Program calculator data with the 2027 dates of the eight holidays shared with the Canada Labour Code
+        url: https://wages-salaires.service.canada.ca/_conf/assets/js/general_holiday.js
+    verified: 2027-01-01
+    confidence: medium
+    notes: Drafted from the statutory rule by the source refresher on 2027-01-01; replace with the authority's published list when it appears.
+    holidays:
+      - date: 2028-01-01
+        name: New Year's Day
+        note: "A Saturday: where it is a non-working day, a substitute day off applies."
+      - date: 2028-02-21
+        name: Family Day
+      - date: 2028-04-14
+        name: Good Friday
+      - date: 2028-05-22
+        name: Victoria Day
+      - date: 2028-07-01
+        name: Canada Day
+        note: "A Saturday: where it is a non-working day, a substitute day off applies."
+      - date: 2028-09-04
+        name: Labour Day
+      - date: 2028-10-09
+        name: Thanksgiving Day
+      - date: 2028-12-25
+        name: Christmas Day
+      - date: 2028-12-26
+        name: Boxing Day
+  - id: ca-on-bank-2028
+    title: "Ontario bank holidays 2028: Canadian payment system closures (Payments Canada Lynx and ACSS)"
+    kind: bank
+    scope: CA-ON
+    year: 2028
+    authority: Payments Canada (operator of Lynx and the ACSS)
+    source:
+      title: Payments Canada, system closure schedule
+      url: https://www.payments.ca/system-closure-schedule
+    alsoSee:
+      - title: Archived Payments Canada closure schedule, December 2022 (weekend holidays closed the next business day)
+        url: https://web.archive.org/web/20221219221000/https://www.payments.ca/system-closure-schedule
+      - title: Archived Payments Canada closure schedule, October 2023 (Saturday holidays closed the following Monday)
+        url: https://web.archive.org/web/20231001000335/https://www.payments.ca/system-closure-schedule
+      - title: Bank of Canada holiday schedule
+        url: https://www.bankofcanada.ca/press/upcoming-events/bank-of-canada-holiday-schedule/
+      - title: Bills of Exchange Act, R.S.C. 1985, c. B-4, s. 42 (non-juridical days)
+        url: https://laws-lois.justice.gc.ca/eng/acts/B-4/section-42.html
+    verified: 2027-01-01
+    confidence: medium
+    notes: Drafted from the statutory rule by the source refresher on 2027-01-01; replace with the authority's published list when it appears.
+    holidays:
+      - date: 2028-01-03
+        name: New Year's Day
+        actual: 2028-01-01
+        note: Closure for New Year's Day, which falls on a Saturday.
+      - date: 2028-04-14
+        name: Good Friday
+      - date: 2028-05-22
+        name: Victoria Day
+      - date: 2028-07-03
+        name: Canada Day
+        actual: 2028-07-01
+        note: Closure for Canada Day, which falls on a Saturday.
+      - date: 2028-09-04
+        name: Labour Day
+      - date: 2028-10-02
+        name: National Day for Truth and Reconciliation
+        actual: 2028-09-30
+        note: Closure for National Day for Truth and Reconciliation, which falls on a Saturday.
+      - date: 2028-10-09
+        name: Thanksgiving Day
+      - date: 2028-11-13
+        name: Remembrance Day
+        actual: 2028-11-11
+        note: Closure for Remembrance Day, which falls on a Saturday.
+      - date: 2028-12-25
+        name: Christmas Day
+      - date: 2028-12-26
+        name: Boxing Day
+  - id: us-federal-2028
+    title: United States federal holidays 2028 (5 U.S.C. 6103, OPM schedule)
+    kind: statutory
+    scope: US
+    year: 2028
+    authority: U.S. Office of Personnel Management (5 U.S.C. 6103)
+    source:
+      title: OPM, Federal holidays (2027 schedule; 31 December 2027 is on the 2028 tab)
+      url: https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
+    alsoSee:
+      - title: 5 U.S.C. 6103 Holidays (govinfo)
+        url: https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partIII-subpartE-chap61-subchapI-sec6103.htm
+      - title: OPM fact sheet, federal holidays - in lieu of determination
+        url: https://www.opm.gov/policy-data-oversight/pay-leave/work-schedules/fact-sheets/Federal-Holidays-In-Lieu-Of-Determination
+      - title: OPM federal holidays iCalendar feed
+        url: https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/holidays.ics
+    verified: 2027-01-01
+    confidence: medium
+    notes: Drafted from the statutory rule by the source refresher on 2027-01-01; replace with the authority's published list when it appears.
+    holidays:
+      - date: 2028-01-17
+        name: Birthday of Martin Luther King, Jr.
+      - date: 2028-02-21
+        name: Washington's Birthday
+      - date: 2028-05-29
+        name: Memorial Day
+      - date: 2028-06-19
+        name: Juneteenth National Independence Day
+      - date: 2028-07-04
+        name: Independence Day
+      - date: 2028-09-04
+        name: Labor Day
+      - date: 2028-10-09
+        name: Columbus Day
+      - date: 2028-11-10
+        name: Veterans Day
+        actual: 2028-11-11
+        note: Observed; the legal holiday is a Saturday.
+      - date: 2028-11-23
+        name: Thanksgiving Day
+      - date: 2028-12-25
+        name: Christmas Day
+  - id: us-fed-bank-2028
+    title: Federal Reserve System holidays 2028 (Federal Reserve Board K.8)
+    kind: bank
+    scope: US
+    year: 2028
+    authority: Board of Governors of the Federal Reserve System
+    source:
+      title: K.8 - Holidays observed by the Federal Reserve System 2026-2030
+      url: https://www.federalreserve.gov/aboutthefed/k8.htm
+    alsoSee:
+      - title: Federal Reserve Financial Services, holiday schedules (FedCash)
+        url: https://www.frbservices.org/about/holiday-schedules/
+      - title: 5 U.S.C. 6103 Holidays (govinfo)
+        url: https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partIII-subpartE-chap61-subchapI-sec6103.htm
+    verified: 2027-01-01
+    confidence: medium
+    notes: Drafted from the statutory rule by the source refresher on 2027-01-01; replace with the authority's published list when it appears.
+    holidays:
+      - date: 2028-01-01
+        name: New Year's Day
+        note: A Saturday; Reserve Banks are open the Friday before.
+      - date: 2028-01-17
+        name: Birthday of Martin Luther King, Jr.
+      - date: 2028-02-21
+        name: Washington's Birthday
+      - date: 2028-05-29
+        name: Memorial Day
+      - date: 2028-06-19
+        name: Juneteenth National Independence Day
+      - date: 2028-07-04
+        name: Independence Day
+      - date: 2028-09-04
+        name: Labor Day
+      - date: 2028-10-09
+        name: Columbus Day
+      - date: 2028-11-11
+        name: Veterans Day
+        note: A Saturday; Reserve Banks are open the Friday before.
+      - date: 2028-11-23
+        name: Thanksgiving Day
+      - date: 2028-12-25
+        name: Christmas Day

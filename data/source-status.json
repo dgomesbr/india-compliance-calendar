@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T05:29:35.981Z",
+ "checked": "2027-01-01T05:52:06.473Z",
  "runner": "GitHub Actions",
  "official": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "source": "GST portal due dates",
-   "window": "due 2026-12, 2027-01",
+   "window": "due 2027-01",
    "items": 12,
    "unmatched": [],
    "calendarOnly": []
@@ -20,8 +20,8 @@
  ],
  "links": {
   "total": 686,
-  "answered": 252,
-  "refused": 244,
+  "answered": 265,
+  "refused": 225,
   "unreachable": [
    {
     "url": "https://apct.gov.in/apportal/",
@@ -233,14 +233,6 @@
     ]
    },
    {
-    "url": "https://eportal.incometax.gov.in/iec/foservices/#/pre-login/verifyYourPAN",
-    "status": "unreachable",
-    "detail": "fetch failed",
-    "citedBy": [
-     "source entity-pan-verification"
-    ]
-   },
-   {
     "url": "https://ewaybillgst.gov.in/",
     "status": "unreachable",
     "detail": "fetch failed",
@@ -262,6 +254,14 @@
     "detail": "fetch failed",
     "citedBy": [
      "source state-lwf-gj"
+    ]
+   },
+   {
+    "url": "https://go.lsgkerala.gov.in/files/go20240627_37169.pdf",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-kl-halfyearly"
     ]
    },
    {
@@ -1337,12 +1337,21 @@
     ]
    },
    {
-    "url": "https://web.archive.org/web/20260308000203/https://www.mahagst.gov.in/mr/profession-tax-and-allied-acts-notifications",
+    "url": "https://web.archive.org/web/20221219221000/https://www.payments.ca/system-closure-schedule",
     "status": "unreachable",
     "detail": "fetch failed",
     "citedBy": [
-     "state-pt-mh-ptrc-annual",
-     "state-pt-mh-ptrc-monthly"
+     "ca-on-bank-2027",
+     "ca-on-bank-2028"
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20250121142111/https://documents.doptcirculars.nic.in/D2/D02est/List%20of%20holidays%202025KtKLw.pdf",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "central-gazetted-2025",
+     "central-restricted-2025"
     ]
    },
    {
@@ -1455,6 +1464,22 @@
     ]
    },
    {
+    "url": "https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=2009",
+    "status": "unreachable",
+    "detail": "timeout",
+    "citedBy": [
+     "source entity-rbi-ifsc-lists"
+    ]
+   },
+   {
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13268&Mode=0",
+    "status": "unreachable",
+    "detail": "timeout",
+    "citedBy": [
+     "rbi-fema-grn-quarterly"
+    ]
+   },
+   {
     "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTAct.aspx",
     "status": "unreachable",
     "detail": "fetch failed",
@@ -1530,6 +1555,24 @@
     "detail": "fetch failed",
     "citedBy": [
      "state-pt-ts-enrolment"
+    ]
+   },
+   {
+    "url": "https://www.tnurbantree.tn.gov.in/wp-content/uploads/2023/07/Act-2023.pdf",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-tn-employer-halfyearly",
+     "state-pt-tn-entity-halfyearly"
+    ]
+   },
+   {
+    "url": "https://www.tnurbantree.tn.gov.in/wp-content/uploads/2023/07/Rules-2023.pdf",
+    "status": "unreachable",
+    "detail": "fetch failed",
+    "citedBy": [
+     "state-pt-tn-employer-halfyearly",
+     "state-pt-tn-entity-halfyearly"
     ]
    },
    {
@@ -1615,14 +1658,6 @@
     ]
    },
    {
-    "url": "https://publicholidays.in/2026-dates/",
-    "status": "not-found",
-    "detail": "HTTP 404",
-    "citedBy": [
-     "source publicholidays-in"
-    ]
-   },
-   {
     "url": "https://razorpay.com/docs/payroll/faqs/",
     "status": "not-found",
     "detail": "HTTP 404",
@@ -1637,62 +1672,42 @@
     "citedBy": [
      "source ncdex-holidays"
     ]
+   },
+   {
+    "url": "https://www.rbi.org.in/notifications_rss.xml",
+    "status": "not-found",
+    "detail": "HTTP 404",
+    "citedBy": [
+     "source rbi-notifications-rss"
+    ]
+   },
+   {
+    "url": "https://www.rbi.org.in/pressreleases_rss.xml",
+    "status": "not-found",
+    "detail": "HTTP 404",
+    "citedBy": [
+     "source rbi-press-releases-rss"
+    ]
    }
   ]
  },
  "holidays": {
   "checked": [
-   "ca-federal-2026",
-   "ca-on-statutory-2026",
-   "ca-on-bank-2026",
-   "us-federal-2026",
-   "us-fed-bank-2026",
    "ca-federal-2027",
    "ca-on-statutory-2027",
    "ca-on-bank-2027",
    "us-federal-2027",
    "us-fed-bank-2027"
   ],
-  "drafted": [],
+  "drafted": [
+   "ca-federal-2028",
+   "ca-on-statutory-2028",
+   "ca-on-bank-2028",
+   "us-federal-2028",
+   "us-fed-bank-2028"
+  ],
   "mismatches": [],
   "crossChecks": [
-   {
-    "source": "OPM federal holidays feed",
-    "year": 2026,
-    "list": "us-federal-2026",
-    "missing": [],
-    "extra": []
-   },
-   {
-    "source": "Federal Register closure orders",
-    "year": 2026,
-    "list": "us-federal-2026",
-    "missing": [
-     "2026-12-24"
-    ],
-    "extra": []
-   },
-   {
-    "source": "Labour Program general holidays",
-    "year": 2026,
-    "list": "ca-federal-2026",
-    "missing": [],
-    "extra": []
-   },
-   {
-    "source": "Payments Canada closure schedule",
-    "year": 2026,
-    "list": "ca-on-bank-2026",
-    "missing": [],
-    "extra": []
-   },
-   {
-    "source": "canada-holidays.ca",
-    "year": 2026,
-    "list": "ca-on-statutory-2026",
-    "missing": [],
-    "extra": []
-   },
    {
     "source": "OPM federal holidays feed",
     "year": 2027,
